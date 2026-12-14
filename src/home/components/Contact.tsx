@@ -75,10 +75,10 @@ export default function Contact() {
             </a>
 
             <a
-              href="mailto:dispatch@nycplumberco.com?subject=Plumbing%20Service%20Request%20-%20NYC%20Plumber%20Co"
+              href="sms:+19297174784"
               className="w-full sm:flex-1 inline-flex items-center justify-center gap-2 py-4 px-6 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-200 border border-white/15 font-semibold text-sm tracking-wider uppercase transition-all"
             >
-              <span>Email Dispatch</span>
+              <span>Text (929) 717-4784</span>
             </a>
           </div>
 
@@ -95,7 +95,7 @@ export default function Contact() {
               <Clock className="w-4 h-4 text-sky-400 mt-1 shrink-0" />
               <div>
                 <p className="text-xs font-mono text-slate-400 uppercase tracking-wider">Hours of Operation</p>
-                <p className="text-sm font-semibold text-slate-200">Open 24 Hours • 7 Days a Week</p>
+                <p className="text-sm font-semibold text-slate-200">Same-Day Service • 7 Days a Week</p>
               </div>
             </div>
           </div>

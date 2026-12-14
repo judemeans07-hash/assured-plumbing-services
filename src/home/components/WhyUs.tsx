@@ -16,7 +16,7 @@ export default function WhyUs() {
     {
       icon: FileText,
       title: 'Transparent, Upfront Pricing',
-      text: 'No hidden fees or surprise emergency surcharges. We provide clear, itemized estimates for your approval before starting any work, backed by our service guarantee.',
+      text: 'No hidden fees or surprise emergency surcharges. We provide clear, itemized estimates for your approval before starting any work, focused on quality workmanship.',
     },
     {
       icon: Shield,
@@ -30,7 +30,7 @@ export default function WhyUs() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
           {/* Left Column: Bold Editorial Statement */}
-          <div className="lg:col-span-5 sticky top-32">
+          <div className="lg:col-span-5 lg:sticky lg:top-32">
             <span className="font-mono text-xs uppercase tracking-[0.25em] text-sky-400 block mb-4">
               Our Commitment
             </span>

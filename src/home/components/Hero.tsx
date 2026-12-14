@@ -93,8 +93,8 @@ export default function Hero() {
             <div className="flex items-start gap-3">
               <Clock className="w-5 h-5 text-sky-400 mt-1 shrink-0" />
               <div>
-                <p className="font-display text-xl font-bold text-white tracking-tight">45 Mins</p>
-                <p className="text-xs text-slate-400 font-mono">Average NYC Arrival</p>
+                <p className="font-display text-xl font-bold text-white tracking-tight">Same-Day Service</p>
+                <p className="text-xs text-slate-400 font-mono">Fast Local Response</p>
               </div>
             </div>
 
@@ -109,10 +109,9 @@ export default function Hero() {
             <div className="flex items-start gap-3">
               <MapPin className="w-5 h-5 text-sky-400 mt-1 shrink-0" />
               <div>
-                <p className="font-display text-xl font-bold text-white tracking-tight">1 Liberty St</p>
-                <p className="text-xs text-slate-400 font-mono">Downtown Dispatch Hub</p>
+                <p className="font-display text-xl font-bold text-white tracking-tight">5-Star Rated</p>
+                <p className="text-xs text-slate-400 font-mono">Verified Google Reviews</p>
               </div>
-            </div>
             </div>
           </div>
         </div>

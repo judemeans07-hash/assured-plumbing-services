@@ -33,11 +33,11 @@ export default function Navbar() {
             </span>
             <span className="text-slate-300 uppercase tracking-widest font-semibold text-[10px]">NYC Active Dispatch</span>
             <span className="hidden md:inline text-slate-500">|</span>
-            <span className="hidden md:inline text-slate-400">Citywide Dispatch Available</span>
+            <span className="hidden md:inline text-slate-400">Serving New York City & Surrounding Neighborhoods</span>
           </div>
           <div className="flex items-center gap-4 text-[11px]">
             <span className="hidden sm:inline text-slate-400">Upfront Estimates • Honest Pricing</span>
-            <span className="text-amber-400/90 font-medium font-sans">Avg. Response: 45 Mins</span>
+            <span className="text-amber-400/90 font-medium font-sans">Same-Day Service Available</span>
           </div>
         </div>
       </div>
