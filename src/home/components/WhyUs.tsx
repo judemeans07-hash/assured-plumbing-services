@@ -5,23 +5,23 @@ export default function WhyUs() {
   const pillars = [
     {
       icon: Zap,
-      title: 'Fast Local Dispatch',
-      text: 'Based in Astoria, our dispatch team coordinates technicians across Queens so someone arrives promptly when you have a plumbing problem.',
+      title: 'Fast Local Response',
+      text: 'Based in Astoria, we serve Astoria and surrounding Queens neighborhoods and aim to get a technician to you quickly when you have a plumbing problem.',
     },
     {
       icon: Award,
-      title: 'Experienced & Courteous Techs',
-      text: 'Our plumbers are knowledgeable, respectful of your home, and take pride in clean work. We protect your floors, work with care, and clean up thoroughly before leaving.',
+      title: 'Careful, Respectful Service',
+      text: 'Our goal is tidy, respectful work in your home — protecting your space and cleaning up when the job is done.',
     },
     {
       icon: FileText,
       title: 'Transparent, Upfront Pricing',
-      text: 'No hidden fees or surprise emergency surcharges. We provide clear, itemized estimates for your approval before starting any work, focused on quality workmanship.',
+      text: 'We provide clear estimates for your approval before starting any work, focused on quality workmanship.',
     },
     {
       icon: Shield,
-      title: 'Modern Leak & Drain Diagnostics',
-      text: 'We use professional inspection cameras and leak-detection tools to pinpoint blockages and hidden pipe issues quickly—saving you from unnecessary drywall or floor damage.',
+      title: 'Leak & Drain Diagnostics',
+      text: 'We use professional inspection tools to locate blockages and hidden pipe issues, helping avoid unnecessary drywall or floor damage.',
     },
   ];
 
@@ -38,19 +38,8 @@ export default function WhyUs() {
               Straightforward plumbing you can depend on, day or night.
             </h2>
             <p className="text-slate-300 text-base leading-relaxed mb-8">
-              Plumbing problems in NYC are stressful enough without dealing with late arrivals, surprise charges, or messy work. We built our company around prompt dispatch, honest communication, and doing the job right the first time.
+              Plumbing problems are stressful enough without dealing with late arrivals, surprise charges, or messy work. We built our company around prompt dispatch, honest communication, and doing the job right.
             </p>
-            <div className="p-6 rounded-lg bg-slate-900/90 border border-white/10">
-              <div className="flex items-center gap-3 mb-2">
-                <div className="h-2 w-2 rounded-full bg-emerald-400" />
-                <span className="text-xs font-mono text-white uppercase tracking-wider font-semibold">
-                  Co-op & Building Friendly
-                </span>
-              </div>
-              <p className="text-xs text-slate-400 leading-normal">
-                Need service in a managed co-op, condo, or commercial space? We regularly coordinate with building supers and management so service goes smoothly without unnecessary friction.
-              </p>
-            </div>
           </div>
 
           {/* Right Column: Clean Grid of Pillars with Restrained Corners */}

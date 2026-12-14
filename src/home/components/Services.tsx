@@ -27,7 +27,7 @@ export default function Services() {
       description:
         'Rapid response for burst pipes, sudden leaks, overflowing fixtures, and no-water emergencies — day or night, across Astoria and the surrounding Queens neighborhoods.',
       icon: AlertCircle,
-      features: ['Around-the-clock dispatch', 'Careful, clean repairs', 'Upfront pricing before work begins'],
+      features: ['Around-the-clock dispatch', 'Careful, clean repairs', 'Estimate before work begins'],
     },
     {
       num: '02',
@@ -57,7 +57,7 @@ export default function Services() {
       num: '04',
       title: 'Faucet & Fixture Replacement',
       description:
-        'Installation and replacement of faucets, showerheads, toilets, shut-off valves, and piping connections for apartments and homes throughout the neighborhood.',
+        'Installation and replacement of faucets, showerheads, toilets, shut-off valves, and piping connections.',
       icon: Wrench,
       features: ['Quality fixtures and fittings', 'Tidy, respectful technicians', 'Neat and durable workmanship'],
     },
@@ -77,7 +77,7 @@ export default function Services() {
             Reliable plumbing services for homes, apartments, and businesses.
           </h2>
           <p className="text-slate-400 text-base leading-relaxed">
-            From historic brownstones to modern apartments and local commercial storefronts, our experienced plumbers diagnose the issue quickly, explain the fix clearly, and keep your space clean.
+            From sudden leaks to stubborn clogs and water heater trouble, we aim to diagnose the issue, explain the fix clearly, and keep your space clean.
           </p>
         </div>
 

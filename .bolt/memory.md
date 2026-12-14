@@ -7,7 +7,7 @@
 
 ## Brand personality & voice
 
-- Trustworthy, direct, locally focused; claims must stay verifiable and modest — no warranties, license numbers, or dollar guarantees.
+- Trustworthy, direct, locally focused; claims must stay verifiable and modest — no warranties, license numbers, dollar guarantees, or unverified service-area/property-type claims.
 
 ## Visual design & UX direction
 
@@ -18,14 +18,17 @@
 ## Decisions, constraints & rationale
 
 - 24/7 availability is confirmed by the client: top bar "Open 24/7 for Emergency Dispatch", hero stat "24/7 Service / Fast Local Response", contact/footer hours "Open 24/7 • 7 Days a Week". Per client, do **not** use "365 days a year" phrasing.
-- Business details (client-provided): Business name "Plumbing Emergency Service 24/7"; phone (917) 603-7751 (`tel:`/`sms:+19176037751`); address 25-81 34th St, Astoria, NY 11103; service area Astoria, Long Island City, Sunnyside, Woodside & Queens.
+- Business details (client-provided): Business name "Plumbing Emergency Service 24/7"; phone (917) 603-7751 (`tel:`/`sms:+19176037751`); address 25-81 34th St, Astoria, NY 11103.
+- Service area wording (client-corrected): only "Based in Astoria, Queens — Serving Astoria & Surrounding Queens Neighborhoods" — do **not** list specific neighborhoods (Long Island City, Sunnyside, Woodside, etc.) anywhere (footer, top bar, hero, contact, services intro).
 - Services: 24/7 Emergency Plumbing, Rapid Drain Cleaning, Shower & Bathtub Clogs, Faucet & Fixture Replacement, Water Heater Repairs & Leak Detection (five service cards).
 - Rating badge/metrics: "4.8★ Rated (76 Google Reviews)" — client-provided, replaces old "5-Star Rated" claims.
 - Reviews section uses four exact real customer reviews (Wendy I., Orlando H., Ali B., Willie E., all "Verified Customer") — wording must stay intact.
 - Review cards simplified: location/service/price tags removed in favor of name + "Verified Customer" label.
+- Removed per client (unverified claims): "Co-op & Building Friendly" box; "no hidden fees or surprise surcharges"; "experienced plumbers"; brownstones/commercial storefronts mentions; "doing the job right the first time"; citywide dispatch-team coordination. Replaced with modest wording (upfront estimates, careful, clean work).
 - HTML `<title>`: "Fast, Reliable Plumbing | Plumbing Emergency Service 24/7".
 - `website.json` businessName/websiteName updated to match.
 
 ## Open questions & assumptions
 
 - "Licensed & Insured" phrasing assumed acceptable; actual license details intentionally omitted from copy.
+- Actual full service area beyond Astoria is unknown; avoid naming specific neighborhoods unless client confirms.

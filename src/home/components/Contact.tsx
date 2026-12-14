@@ -30,7 +30,7 @@ export default function Contact() {
             viewport={{ once: true }}
             className="text-base sm:text-lg text-slate-300 max-w-xl mx-auto leading-relaxed"
           >
-            Don't let a small leak turn into costly water damage. Call our direct line for fast dispatch and upfront estimates across Astoria, Long Island City, Sunnyside, Woodside & Queens.
+            Don't let a small leak turn into costly water damage. Call our direct line for fast dispatch and upfront estimates in Astoria & surrounding Queens neighborhoods.
           </motion.p>
         </div>
 
@@ -95,7 +95,7 @@ export default function Contact() {
               <MapPin className="w-4 h-4 text-sky-400 mt-1 shrink-0" />
               <div>
                 <p className="text-xs font-mono text-slate-400 uppercase tracking-wider">Service Area</p>
-                <p className="text-sm font-semibold text-slate-200">Astoria, LIC, Sunnyside, Woodside & Queens</p>
+                <p className="text-sm font-semibold text-slate-200">Astoria & Surrounding Queens Neighborhoods</p>
               </div>
             </div>
 

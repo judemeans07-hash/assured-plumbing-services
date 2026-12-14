@@ -18,7 +18,7 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-slate-400 text-sm leading-relaxed max-w-sm mb-6">
-              Dependable, straightforward 24/7 plumbing services for apartments and homes throughout Astoria, Long Island City, Sunnyside, Woodside, and Queens. Fast response, upfront quotes, and quality workmanship.
+              Dependable, straightforward 24/7 plumbing services based in Astoria, Queens. Upfront quotes and quality workmanship.
             </p>
             <div className="flex items-center gap-2 text-xs font-mono text-slate-500">
               <span>Prompt Local Service</span>
@@ -68,7 +68,7 @@ export default function Footer() {
               </li>
               <li className="flex items-start gap-3">
                 <MapPin className="w-4 h-4 text-sky-400 shrink-0 mt-0.5" />
-                <span>Serving Astoria, Long Island City, Sunnyside, Woodside & Queens</span>
+                <span>Based in Astoria, Queens — Serving Astoria & Surrounding Queens Neighborhoods</span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="w-4 h-4 text-sky-400 shrink-0" />

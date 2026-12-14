@@ -33,7 +33,7 @@ export default function Navbar() {
             </span>
             <span className="text-slate-300 uppercase tracking-widest font-semibold text-[10px]">Queens Active Dispatch</span>
             <span className="hidden md:inline text-slate-500">|</span>
-            <span className="hidden md:inline text-slate-400">Serving Astoria, Long Island City, Sunnyside, Woodside & Queens</span>
+            <span className="hidden md:inline text-slate-400">Based in Astoria, Queens — Serving Astoria & Surrounding Queens Neighborhoods</span>
           </div>
           <div className="flex items-center gap-4 text-[11px]">
             <span className="hidden sm:inline text-slate-400">Upfront Estimates • Honest Pricing</span>

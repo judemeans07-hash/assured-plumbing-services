@@ -57,7 +57,7 @@ export default function Hero() {
             transition={{ ...springTransition, delay: 0.3 }}
             className="text-base sm:text-xl text-slate-300 font-normal leading-relaxed max-w-2xl mb-10"
           >
-            Dependable emergency and scheduled plumbing for Astoria, Long Island City, Sunnyside, Woodside, and Queens. From sudden leaks to drain clogs and water heaters, we provide upfront quotes and clean, reliable work.
+            Dependable emergency and scheduled plumbing based in Astoria, Queens. From sudden leaks to drain clogs and water heaters, we provide upfront quotes and clean, reliable work.
           </motion.p>
 
           {/* Primary Action Buttons */}
