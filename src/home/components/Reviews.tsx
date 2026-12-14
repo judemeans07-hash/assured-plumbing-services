@@ -1,42 +1,34 @@
 import { motion } from 'framer-motion';
-import { Star, CheckCircle, Quote, Tag } from 'lucide-react';
+import { Star, CheckCircle, Quote } from 'lucide-react';
 
 export default function Reviews() {
   const reviews = [
     {
       quote:
-        'It was a great experience for plumbing services. The technician arrived right on time, was extremely professional, and took the time to clearly explain what was causing the issue and how they planned to fix it. Their work was quick, clean, and meticulous—they even wore shoe covers and left the work area completely spotless when they were done.',
-      author: 'Jasleen K.',
-      location: 'New York, NY',
-      service: 'Drain cleaning',
-      priceAssessment: 'Great',
+        'Called at 2 AM with only about two hours before I had to leave the apartment for a trip. My husband and I were super stressed out, but Hector was great! He calmly asked questions on the phone, gave realistic estimates and was upfront about the high price due to the hour of the day, and came and worked promptly. Was very professional and I would call this service again.',
+      author: 'Wendy I.',
+      label: 'Verified Customer',
       featured: true,
     },
     {
       quote:
-        'Exceptional service. The men came right on time to help resolve the toilet plumbing issue. Managed to fix the problem with no mess, in a reasonable amount of time, and went above and beyond to ensure I had the most affordable price for the job.',
-      author: 'Emillio T.',
-      location: 'New York, NY',
-      service: 'Toilet repair',
-      priceAssessment: 'Great',
+        'Highly recommend Hector for any plumbing work. He’s always super responsive, quick to communicate, and consistently gives fair, reasonable pricing. A fast, honest, and reliable plumber is hard to find—Hector is definitely one of them.',
+      author: 'Orlando H.',
+      label: 'Verified Customer',
       featured: false,
     },
     {
       quote:
-        'Great plumbing company. They helped unclog my toilet that gave me a lot of problems. They answer and see you within the same day you call. I will contact them again definitely if needed.',
-      author: 'Miyo A.',
-      location: 'New York, NY',
-      service: 'Toilet repair',
-      priceAssessment: 'Great',
+        'Plumbing Emergency Services was by far one of the best plumbing corporations I’ve came across. They sent over Hector, one of the most helpful, straightforward individuals I’ve seen. If you need anything plumbing related without too much stress, call Plumbing Emergency Service.',
+      author: 'Ali B.',
+      label: 'Verified Customer',
       featured: false,
     },
     {
       quote:
-        'This is a great company. I used them for a water heater installation; they were very professional, neat, affordable, and answered all questions I asked of them. I would definitely recommend using this company for all your plumbing needs.',
-      author: 'Resa G.',
-      location: 'New York, NY',
-      service: 'Water heater installation',
-      priceAssessment: 'Great',
+        'I needed to have my bathroom faucet replaced. They came out within a few hours to give me an estimate for the replacement. The estimate was very reasonable. I was told they will begin the work next morning. They arrived on time and did professional work and cleaned up afterwards. Would definitely use them next time for my plumbing needs.',
+      author: 'Willie E.',
+      label: 'Verified Customer',
       featured: false,
     },
   ];
@@ -51,7 +43,7 @@ export default function Reviews() {
               Client Feedback
             </span>
             <h2 className="font-display text-3xl sm:text-5xl font-bold tracking-tight text-white">
-              Trusted by New Yorkers across the city.
+              Trusted by homeowners across Astoria & Queens.
             </h2>
           </div>
           <div className="flex items-center gap-3 bg-slate-900/90 border border-white/10 px-5 py-3 rounded-lg shrink-0">
@@ -61,7 +53,7 @@ export default function Reviews() {
               ))}
             </div>
             <div className="h-4 w-[1px] bg-white/20" />
-            <span className="text-xs font-mono text-slate-300">5.0 Star Rated Service</span>
+            <span className="text-xs font-mono text-slate-300">4.8★ Rated (76 Google Reviews)</span>
           </div>
         </div>
 
@@ -99,25 +91,18 @@ export default function Reviews() {
                 </p>
               </div>
 
-              <div className="pt-6 border-t border-white/5 space-y-4">
+              <div className="pt-6 border-t border-white/5">
                 <div className="flex items-center justify-between">
                   <div>
                     <h4 className="font-display font-bold text-white text-sm">
                       {rev.author}
                     </h4>
-                    <p className="text-xs text-slate-400 font-mono">{rev.location}</p>
+                    <p className="text-xs text-slate-400 font-mono">{rev.label}</p>
                   </div>
 
                   <span className="inline-flex items-center gap-1.5 text-[11px] font-mono text-emerald-400 bg-emerald-950/60 px-2.5 py-1 rounded border border-emerald-800/40">
-                    <Tag className="w-3 h-3" />
-                    <span>Price Review: {rev.priceAssessment}</span>
-                  </span>
-                </div>
-
-                <div className="flex items-center justify-end">
-                  <span className="inline-flex items-center gap-1.5 text-[11px] text-sky-400 bg-sky-950/60 px-2.5 py-1 rounded border border-sky-800/40 font-mono">
-                    <CheckCircle className="w-3 h-3 shrink-0" />
-                    <span>Service: {rev.service}</span>
+                    <CheckCircle className="w-3 h-3" />
+                    <span>Verified Customer</span>
                   </span>
                 </div>
               </div>

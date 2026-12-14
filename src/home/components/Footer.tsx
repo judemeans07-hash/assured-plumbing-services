@@ -14,11 +14,11 @@ export default function Footer() {
                 <ShieldCheck className="w-4 h-4 text-sky-400" />
               </div>
               <span className="font-display font-bold text-lg tracking-tight text-white">
-                NYC PLUMBER CO
+                PLUMBING EMERGENCY SERVICE 24/7
               </span>
             </div>
             <p className="text-slate-400 text-sm leading-relaxed max-w-sm mb-6">
-              Dependable, straightforward plumbing services for apartments, brownstones, and commercial properties throughout New York City. Fast response, upfront quotes, and quality workmanship.
+              Dependable, straightforward 24/7 plumbing services for apartments and homes throughout Astoria, Long Island City, Sunnyside, Woodside, and Queens. Fast response, upfront quotes, and quality workmanship.
             </p>
             <div className="flex items-center gap-2 text-xs font-mono text-slate-500">
               <span>Prompt Local Service</span>
@@ -64,12 +64,16 @@ export default function Footer() {
             <ul className="space-y-3.5 text-xs text-slate-300">
               <li className="flex items-start gap-3">
                 <MapPin className="w-4 h-4 text-sky-400 shrink-0 mt-0.5" />
-                <span>1 Liberty St, New York, NY 10006, United States</span>
+                <span>25-81 34th St, Astoria, NY 11103, United States</span>
+              </li>
+              <li className="flex items-start gap-3">
+                <MapPin className="w-4 h-4 text-sky-400 shrink-0 mt-0.5" />
+                <span>Serving Astoria, Long Island City, Sunnyside, Woodside & Queens</span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="w-4 h-4 text-sky-400 shrink-0" />
-                <a href="tel:+19297174784" className="hover:text-white font-mono transition-colors font-bold">
-                  (929) 717-4784
+                <a href="tel:+19176037751" className="hover:text-white font-mono transition-colors font-bold">
+                  (917) 603-7751
                 </a>
               </li>
               <li className="flex items-center gap-3">
@@ -82,9 +86,9 @@ export default function Footer() {
 
         {/* Bottom copyright - strictly NO social media links */}
         <div className="pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 font-mono gap-4">
-          <p>© {currentYear} NYC Plumber Co. All rights reserved.</p>
+          <p>© {currentYear} Plumbing Emergency Service 24/7. All rights reserved.</p>
           <div className="flex items-center gap-6 text-[11px]">
-            <span>One Liberty Plaza • Downtown Manhattan Hub</span>
+            <span>Astoria • Queens, NYC Hub</span>
           </div>
         </div>
       </div>

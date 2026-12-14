@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { AlertCircle, Waves, Flame, Wrench, ArrowRight, CheckCircle2 } from 'lucide-react';
+import { AlertCircle, Waves, Flame, Wrench, Droplets, ArrowRight, CheckCircle2 } from 'lucide-react';
 
 export default function Services() {
   const containerVariants = {
@@ -23,33 +23,41 @@ export default function Services() {
   const capabilities = [
     {
       num: '01',
-      title: 'Emergency Leak & Pipe Repairs',
+      title: '24/7 Emergency Plumbing',
       description:
-        'Quick containment and repair for burst pipes, leaking joints, dripping valves, and overflowing fixtures before water causes costly damage to your floors or ceiling.',
+        'Rapid response for burst pipes, sudden leaks, overflowing fixtures, and no-water emergencies — day or night, across Astoria and the surrounding Queens neighborhoods.',
       icon: AlertCircle,
-      features: ['Fast NYC emergency dispatch', 'Careful, clean repairs', 'Upfront pricing before work begins'],
+      features: ['Around-the-clock dispatch', 'Careful, clean repairs', 'Upfront pricing before work begins'],
     },
     {
       num: '02',
-      title: 'Drain Cleaning & Clog Clearing',
+      title: 'Rapid Drain Cleaning',
       description:
-        'Clearing stubborn kitchen sinks, backed-up toilets, shower drains, and main lines using professional drain snakes and clearing equipment that gets water flowing smoothly again.',
+        'Clearing stubborn kitchen sinks, backed-up toilets, and main lines using professional drain snakes and clearing equipment that gets water flowing smoothly again.',
       icon: Waves,
       features: ['Camera inspections when needed', 'Thorough blockage removal', 'Practical advice to prevent clogs'],
     },
     {
       num: '03',
-      title: 'Water Heater Repair & Replacement',
+      title: 'Shower & Bathtub Clogs',
       description:
-        'Fast repairs and replacement for gas, electric, and tankless water heaters. We help you choose the right unit for your space, install it cleanly, and haul away the old one.',
-      icon: Flame,
-      features: ['Repairs on popular models', 'Complete old unit haul-away', 'Tested for safety and leaks'],
+        'Standing water and slow-draining tubs cleared fast. We remove hair and soap buildup, clear the trap and branch lines, and make sure your shower and tub drain freely again.',
+      icon: Droplets,
+      features: ['Thorough blockage removal', 'Trap and branch line clearing', 'Practical advice to prevent clogs'],
     },
     {
       num: '04',
-      title: 'Fixture & Pipe Upgrades',
+      title: 'Water Heater Repairs & Leak Detection',
       description:
-        'Installation and replacement of faucets, toilets, shut-off valves, and piping connections for apartments, brownstones, and local retail spaces.',
+        'Fast repairs for gas, electric, and tankless water heaters, plus professional leak detection using inspection tools that pinpoint hidden pipe issues without unnecessary damage.',
+      icon: Flame,
+      features: ['Repairs on popular models', 'Accurate leak detection', 'Tested for safety and leaks'],
+    },
+    {
+      num: '04',
+      title: 'Faucet & Fixture Replacement',
+      description:
+        'Installation and replacement of faucets, showerheads, toilets, shut-off valves, and piping connections for apartments and homes throughout the neighborhood.',
       icon: Wrench,
       features: ['Quality fixtures and fittings', 'Tidy, respectful technicians', 'Neat and durable workmanship'],
     },
@@ -121,7 +129,7 @@ export default function Services() {
                   </ul>
 
                   <a
-                    href="tel:+19297174784"
+                    href="tel:+19176037751"
                     className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-sky-400 hover:text-sky-300 transition-colors pt-2"
                   >
                     <span>Request Service</span>

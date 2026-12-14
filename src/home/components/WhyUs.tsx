@@ -5,8 +5,8 @@ export default function WhyUs() {
   const pillars = [
     {
       icon: Zap,
-      title: 'Fast Citywide Dispatch',
-      text: 'Our dispatch team coordinates technicians across New York City so someone arrives promptly when you have a plumbing problem.',
+      title: 'Fast Local Dispatch',
+      text: 'Based in Astoria, our dispatch team coordinates technicians across Queens so someone arrives promptly when you have a plumbing problem.',
     },
     {
       icon: Award,
