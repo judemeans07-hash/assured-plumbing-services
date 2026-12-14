@@ -93,7 +93,7 @@ export default function Hero() {
             <div className="flex items-start gap-3">
               <Clock className="w-5 h-5 text-sky-400 mt-1 shrink-0" />
               <div>
-                <p className="font-display text-xl font-bold text-white tracking-tight">Same-Day Service</p>
+                <p className="font-display text-xl font-bold text-white tracking-tight">24/7 Service</p>
                 <p className="text-xs text-slate-400 font-mono">Fast Local Response</p>
               </div>
             </div>
