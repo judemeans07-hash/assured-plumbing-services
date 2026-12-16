@@ -36,7 +36,7 @@ export default function Hero() {
           >
             <span className="h-[2px] w-12 bg-sky-500 inline-block" />
             <span className="text-xs uppercase tracking-[0.25em] font-mono text-sky-400 font-semibold">
-              Fast & Dependable Plumbing • Astoria, Queens
+              Fast & Dependable Plumbing • Ocean Township, Monmouth County
             </span>
           </motion.div>
 
@@ -57,7 +57,7 @@ export default function Hero() {
             transition={{ ...springTransition, delay: 0.3 }}
             className="text-base sm:text-xl text-slate-300 font-normal leading-relaxed max-w-2xl mb-10"
           >
-            Dependable emergency and scheduled plumbing based in Astoria, Queens. From sudden leaks to drain clogs and water heaters, we provide upfront quotes and clean, reliable work.
+            Dependable emergency and scheduled plumbing based in Ocean Township, Monmouth County. From sudden leaks to drain clogs and water heaters, we provide upfront quotes and clean, reliable work.
           </motion.p>
 
           {/* Primary Action Buttons */}
@@ -68,11 +68,11 @@ export default function Hero() {
             className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2"
           >
             <a
-              href="tel:+19176037751"
+              href="tel:+17325080533"
               className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-lg bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold text-sm tracking-wider uppercase transition-all shadow-xl shadow-sky-500/25 active:scale-95"
             >
               <Phone className="w-4 h-4 fill-current" />
-              <span>Call (917) 603-7751</span>
+              <span>Call (732) 508-0533</span>
             </a>
 
             <a
@@ -109,8 +109,8 @@ export default function Hero() {
             <div className="flex items-start gap-3">
               <MapPin className="w-5 h-5 text-sky-400 mt-1 shrink-0" />
               <div>
-                <p className="font-display text-xl font-bold text-white tracking-tight">4.8★ Rated</p>
-                <p className="text-xs text-slate-400 font-mono">76 Google Reviews</p>
+                <p className="font-display text-xl font-bold text-white tracking-tight">4.9★ Rated</p>
+                <p className="text-xs text-slate-400 font-mono">115 Google Reviews</p>
               </div>
             </div>
           </div>

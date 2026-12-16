@@ -5,29 +5,29 @@ export default function Reviews() {
   const reviews = [
     {
       quote:
-        'Called at 2 AM with only about two hours before I had to leave the apartment for a trip. My husband and I were super stressed out, but Hector was great! He calmly asked questions on the phone, gave realistic estimates and was upfront about the high price due to the hour of the day, and came and worked promptly. Was very professional and I would call this service again.',
-      author: 'Wendy I.',
+        'Excellent service! While trying to replace a leaky cartridge in an old kitchen faucet, the faucet threw up the white flag and went down for the count. Found Assured Plumbing Services through an Internet search for small business plumbers local to the Monmouth County area. Not only were the reviews great, but they struck all of the key points: knowledgeable, responsive, professional, and fair price.',
+      author: 'L.R.',
       label: 'Verified Customer',
       featured: true,
     },
     {
       quote:
-        'Highly recommend Hector for any plumbing work. He’s always super responsive, quick to communicate, and consistently gives fair, reasonable pricing. A fast, honest, and reliable plumber is hard to find—Hector is definitely one of them.',
-      author: 'Orlando H.',
+        'Steve was very professional and I was able to get an appointment within 24 hours. Kitchen sink was clogged, he snaked it and it’s up and running again. Thank you Steve, great job. I would recommend him for your plumbing problems.',
+      author: 'Debbie W.',
       label: 'Verified Customer',
       featured: false,
     },
     {
       quote:
-        'Plumbing Emergency Services was by far one of the best plumbing corporations I’ve came across. They sent over Hector, one of the most helpful, straightforward individuals I’ve seen. If you need anything plumbing related without too much stress, call Plumbing Emergency Service.',
-      author: 'Ali B.',
+        'Steve was great to work with. He was super conscientious and kept his work area neat and clean. I would absolutely recommend Assured Plumbing.',
+      author: 'Dana M.',
       label: 'Verified Customer',
       featured: false,
     },
     {
       quote:
-        'I needed to have my bathroom faucet replaced. They came out within a few hours to give me an estimate for the replacement. The estimate was very reasonable. I was told they will begin the work next morning. They arrived on time and did professional work and cleaned up afterwards. Would definitely use them next time for my plumbing needs.',
-      author: 'Willie E.',
+        'Steve with Assured Plumbing sets a high bar for customer service. He is highly courteous, professional, responsive, knowledgeable, and very reasonably priced. Not only will he be my go-to for all future plumbing work, but I will also happily recommend him to anyone in the area looking for a trustworthy plumber. Thank you Assured Plumbing for the wonderful experience, I look forward to working with you again!',
+      author: 'Christopher H.',
       label: 'Verified Customer',
       featured: false,
     },
@@ -43,7 +43,7 @@ export default function Reviews() {
               Client Feedback
             </span>
             <h2 className="font-display text-3xl sm:text-5xl font-bold tracking-tight text-white">
-              Trusted by homeowners across Astoria & Queens.
+              Trusted by homeowners across Ocean Township & Monmouth County.
             </h2>
           </div>
           <div className="flex items-center gap-3 bg-slate-900/90 border border-white/10 px-5 py-3 rounded-lg shrink-0">
@@ -53,7 +53,7 @@ export default function Reviews() {
               ))}
             </div>
             <div className="h-4 w-[1px] bg-white/20" />
-            <span className="text-xs font-mono text-slate-300">4.8★ Rated (76 Google Reviews)</span>
+            <span className="text-xs font-mono text-slate-300">4.9★ Rated (115 Google Reviews)</span>
           </div>
         </div>
 
